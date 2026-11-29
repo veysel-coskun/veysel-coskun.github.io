@@ -437,14 +437,20 @@ a.card:hover,.card.lift:hover{transform:translateY(-4px);box-shadow:0 16px 34px 
 @media (max-width:1000px){.tpl-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- Insight: finance careers roadmap (fc-) ---------- */
-.fc-world{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font:400 .86rem/1.5 var(--sans)}
-.fc-w{border:1px solid var(--hair-strong);border-radius:6px;padding:14px;background:var(--surface)}
-.fc-w p{margin:0 0 8px;color:var(--ink-2)}
-.art .fc-w .fc-wn{font:600 1rem/1.3 var(--sans);color:var(--ink);margin:0 0 6px}
-.fc-w dl{margin:8px 0 0;font-size:.8rem}.fc-w dt{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-top:6px}.fc-w dd{margin:1px 0 0;color:var(--ink-2)}
-.fc-corp{grid-column:1/-1;background:var(--navy);border-color:var(--navy);color:var(--on-navy-3)}
-.art .fc-corp .fc-wn{color:#fff}.fc-corp p,.fc-corp dd{color:var(--on-navy-3)!important}.fc-corp dt{color:var(--accent-on-navy)}
-.fc-corp .fc-tags span{background:var(--navy-2);border-color:var(--navy-line);color:#fff}
+.fc-world{display:grid;gap:6px;font:400 .9rem/1.5 var(--sans)}
+.fc-w{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:baseline;border:1px solid var(--hair-strong);border-radius:6px;padding:10px 14px;background:var(--surface)}
+.art .fc-w p{margin:0;color:var(--ink-2)}
+.art .fc-w .fc-wn{font:600 .92rem/1.35 var(--sans);color:var(--ink)}
+.fc-corp{background:var(--navy);border-color:var(--navy)}
+.art .fc-corp .fc-wn{color:#fff}.art .fc-corp p{color:var(--on-navy-3)}
+.art .fc-me{font:400 .9rem/1.55 var(--sans);background:var(--navy);color:var(--on-navy-3);border-radius:4px;padding:12px 14px;margin:14px 0 0}
+.art .fc-me b{color:var(--accent-on-navy)}
+.art .fc-me+.fc-ex{margin-top:8px}
+.fc-cv{width:100%;border-collapse:collapse;font:400 .84rem/1.35 var(--sans)}
+.fc-cv th{font-size:.7rem;font-weight:600;color:var(--ink);text-align:center;vertical-align:bottom;padding:6px 4px;border-bottom:2px solid var(--navy)}
+.fc-cv th span{display:block;font-weight:500;color:var(--muted);margin-top:2px}
+.fc-cv td{text-align:center;padding:7px 4px;border-bottom:1px solid var(--hair);font-size:1.05rem}.fc-cv td:first-child{text-align:left;font-size:.84rem;white-space:nowrap}
+.fc-m2{color:var(--accent)}.fc-m1{color:#8FA8FF}
 .fc-tags{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 6px}
 .fc-tags span{font:500 .74rem/1.3 var(--sans);padding:3px 7px;border-radius:3px;background:var(--plane);border:1px solid var(--hair);color:var(--ink-2)}
 .fc-org{font-family:var(--sans);display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -486,4 +492,4 @@ a.card:hover,.card.lift:hover{transform:translateY(-4px);box-shadow:0 16px 34px 
 .fc-ladder b{display:block;font-size:.84rem;margin-top:6px;line-height:1.3}.fc-ladder em{display:block;font-style:normal;color:var(--muted);font-weight:600;font-size:.72rem}.fc-ladder span{display:block;margin-top:4px;color:var(--ink-2)}
 .fc-ladder li:last-child span,.fc-ladder li:last-child em{color:var(--on-navy-2)}
 .fc-dot{display:grid!important;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff!important;font-weight:700;font-size:.7rem;margin:0!important}
-@media (max-width:680px){.fc-world,.fc-lens,.fc-myths,.fc-rcols{grid-template-columns:minmax(0,1fr)}.fc-cols,.fc-spec{grid-template-columns:repeat(2,minmax(0,1fr))}.fc-ladder{grid-template-columns:minmax(0,1fr)}.art .fc-ladder li{margin-top:0}}
+@media (max-width:680px){.fc-w{grid-template-columns:minmax(0,1fr);gap:2px}.fc-lens,.fc-myths,.fc-rcols{grid-template-columns:minmax(0,1fr)}.fc-cols,.fc-spec{grid-template-columns:repeat(2,minmax(0,1fr))}.fc-ladder{grid-template-columns:minmax(0,1fr)}.art .fc-ladder li{margin-top:0}}
